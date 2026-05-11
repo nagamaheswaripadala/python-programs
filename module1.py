@@ -1,0 +1,2 @@
+def display1():
+    print("this is module1 in mypack2 package")
